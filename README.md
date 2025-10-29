@@ -28,16 +28,16 @@ Placed the interacting objects and used numbered arrows to model the sequential 
 ![ClassDiagram1](https://github.com/user-attachments/assets/a2b7d4b7-a55f-4bb8-8547-6d1edf34eba5)
 
 ### PACKAGE :
-![PackageDiagram1](https://github.com/user-attachments/assets/96a4a628-02af-4b70-8b3f-2e8c0a20fcca)
+![PackageDiagram1](https://github.com/user-attachments/assets/9ff03526-56e8-4d9a-a698-218b83ba7617)
 
 ### SEQUENCE :
 ![SequenceDiagram1](https://github.com/user-attachments/assets/3d8394e7-084c-41ba-9b87-b6c1621887ff)
 
 ### ACTIVITY :
-![ActivityDiagram1](https://github.com/user-attachments/assets/e52d5cd5-75ba-46c7-a0fe-23f834845df2)
+![ActivityDiagram1](https://github.com/user-attachments/assets/d87c9390-8a49-43b3-8864-0bc880a8bbf8)
 
 ### COMMUNICATION :
-![CommunicationDiagram1](https://github.com/user-attachments/assets/0a97b29e-8ec9-40de-bb89-1861b7edd99f)
+![CommunicationDiagram1](https://github.com/user-attachments/assets/2d3f9c3c-a015-40a0-97e8-33e20fa5520b)
 
 ## RESULT :
 Thus the Hospital management System project was executed and the output was verified.
